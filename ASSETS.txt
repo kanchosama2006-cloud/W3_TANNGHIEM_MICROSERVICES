@@ -1,0 +1,66 @@
+HIÊN NHÀ — ASSET SOURCES
+
+All photographs below are illustrative stand-ins for the frontend demonstration.
+They do not depict verified rooms for rent, landlords, or properties in the demo.
+Some interior images may be architectural renderings supplied by their creator.
+Downloaded 2026-12-08. Source pages explicitly identify the images as free under
+the Unsplash License: https://unsplash.com/license
+
+hero-room.jpg and room-2.jpg
+Spacejoy — A bedroom with a bed and a desk
+https://unsplash.com/photos/808a4AWu8jE
+https://images.unsplash.com/photo-1632119289059-793dd347950f
+
+room-1.jpg
+Duong Ngan — Home, Ho Chi Minh City, Vietnam (bedside, plant, lamp)
+https://unsplash.com/photos/hVjHVN3i8sQ
+https://images.unsplash.com/photo-1705375240087-b407ce835227
+
+room-3.jpg
+Alexey Aladashvili — A modern bedroom is viewed through a glass door
+https://unsplash.com/photos/hIkG3rwaaQE
+https://images.unsplash.com/photo-1750764673942-11e683ec65b0
+
+room-4.jpg
+Alex Tyson — A small bedroom with a bed and a nightstand
+https://unsplash.com/photos/uF7HryN5w4k
+https://images.unsplash.com/photo-1721824318883-cd6688e4bf4b
+
+room-5.jpg
+Alex Tyson — A bedroom with a bed and a plant in the corner
+https://unsplash.com/photos/FX0cwSgRKAs
+https://images.unsplash.com/photo-1723257130763-5bdba3d221a0
+
+room-6.jpg
+Julia (@beazy) — Green potted plant near bed
+https://unsplash.com/photos/5AwCzQganE8
+https://images.unsplash.com/photo-1599243075095-7199cae2c164
+
+room-7.jpg
+Jay Wennington — Green potted plant on white bed
+https://unsplash.com/photos/Z2kTKRxObt8
+https://images.unsplash.com/photo-1582068019386-a943ee9287ae
+
+room-8.jpg
+Archee Lal — Warm light illuminates a bedroom with a bed and plant
+https://unsplash.com/photos/hkCXcR2mcds
+https://images.unsplash.com/photo-1764760764956-fcb78be107a5
+
+lifestyle.jpg
+Abishanth Ahilan — A cozy room bathed in warm sunlight
+https://unsplash.com/photos/kTmbtvbvuM8
+https://images.unsplash.com/photo-1744979766458-a95fee6c9fa2
+
+TYPOGRAPHY
+Be Vietnam Pro, Google Fonts, SIL Open Font License 1.1.
+https://fonts.google.com/specimen/Be+Vietnam+Pro
+https://github.com/google/fonts/tree/main/ofl/bevietnampro
+Self-hosted WOFF2 subsets (Vietnamese, Latin-ext, Latin), normal weights 400,
+500, 600, 700. Font-face declarations: public/fonts/fonts.css.
+License text: public/fonts/OFL-BeVietnamPro.txt.
+
+Lora display serif, roman/italic 400, Vietnamese + Latin-ext + Latin WOFF2 subsets.
+https://fonts.google.com/specimen/Lora
+https://github.com/google/fonts/tree/main/ofl/lora
+SIL Open Font License 1.1, public/fonts/OFL-Lora.txt.
+
